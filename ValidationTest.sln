@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.28010.2050
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidationTest", "ValidationTest\ValidationTest.csproj", "{291BDC4E-E4A4-48C9-BD74-3B1E32864842}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{291BDC4E-E4A4-48C9-BD74-3B1E32864842}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{291BDC4E-E4A4-48C9-BD74-3B1E32864842}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{291BDC4E-E4A4-48C9-BD74-3B1E32864842}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{291BDC4E-E4A4-48C9-BD74-3B1E32864842}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5B02140C-7FDF-424F-B66D-0AC3FFEE0517}
+	EndGlobalSection
+EndGlobal
